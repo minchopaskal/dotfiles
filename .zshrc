@@ -34,6 +34,8 @@ alias rcli='~/code/redis/src/redis-cli'
 alias rserver='~/code/redis/src/redis-server'
 alias cdredis='cd ~/code/redis'
 
+alias b='cmake --build build'
+
 # git auto-completion
 autoload -Uz compinit && compinit
 
