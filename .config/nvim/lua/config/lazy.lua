@@ -46,5 +46,3 @@ require("lazy").setup({
         },
     },
 })
-
-vim.lsp.enable({"clangd"})
